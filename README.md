@@ -15,7 +15,7 @@ A Flutter application for streaming podcasts with login, podcast listing, and au
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Niklaus-IAN/jollyPodcast.git
 cd jollyapp
 ```
 
